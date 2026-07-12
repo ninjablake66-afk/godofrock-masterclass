@@ -38,6 +38,18 @@
     .figure img{width:260px;height:auto;border-radius:8px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 8px 26px rgba(2,6,23,0.6)}
     .figure .caption{color:var(--muted)}
 
+    /* Tactical-card compatibility styles (for inserted snippet) */
+    .tactical-card{background:linear-gradient(180deg,var(--card),#15202a);padding:20px;border-radius:10px;border-left:5px solid var(--accent);box-shadow:0 8px 20px rgba(0,0,0,0.5);margin-top:18px}
+    .tactical-card h2{color:var(--text);margin-bottom:12px}
+    .meta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;background:var(--panel);padding:12px;border-radius:8px;color:var(--muted);margin-bottom:14px}
+    .meta-item{font-size:0.95rem}
+    .meta-item strong{display:block;color:var(--accent);margin-bottom:4px}
+    .blueprint-box{background:var(--panel);padding:16px;border-radius:8px;border-left:4px solid var(--accent-2);color:var(--muted);margin-bottom:14px}
+    .roles-list h3{color:var(--accent);margin-bottom:10px}
+    .role-item{margin-bottom:12px;padding-left:12px;border-left:3px solid rgba(255,255,255,0.02)}
+    .role-item strong{color:var(--text)}
+    .pro-column,.con-column{background:var(--panel);padding:14px;border-radius:8px}
+
     @media (max-width:640px){.figure{flex-direction:column;align-items:flex-start}.figure img{width:100%}}
   </style>
 </head>
@@ -99,6 +111,48 @@
               <li>Requires tight coordination between the LCB and the defensive CM.</li>
             </ul>
           </div>
+        </div>
+
+        <!-- Inserted tactical-card: 3-5-2 Direct Counter Catalyst -->
+        <div class="tactical-card" style="border-left-color: #8b5cf6;">
+            <h2>The 3-5-2 Direct Counter Catalyst</h2>
+            <div style="text-align: center; margin-bottom: 20px;">
+                <img src="../images/352_catalyst.jpg" alt="3-5-2 Tactical Setup" style="max-width: 100%; border-radius: 6px; border: 1px solid #334155;">
+            </div>
+            <div class="meta-grid">
+                <div class="meta-item"><strong>Build Up Style</strong>Short Passing</div>
+                <div class="meta-item"><strong>Def. Approach</strong>High</div>
+                <div class="meta-item"><strong>Line Height</strong>62</div>
+            </div>
+
+            <div class="blueprint-box" style="border-left-color: #8b5cf6;">
+                <h3>Tactical Blueprint</h3>
+                <p>A classic competitive formation optimized for modern transitions. By combining a rigid, deep-lying defensive midfield block with a high defensive line (62), this structure traps teams in the middle third and instantly springs counters through a rapid, central 3-man attacking sequence.</p>
+            </div>
+
+            <div class="roles-list">
+                <h3>Key Player Roles & Instructions</h3>
+                <div class="role-item"><strong>ST (Advanced Forward - Attack):</strong> Pushes high up the pitch to force the opponent's defensive line backwards and create breakaways.</div>
+                <div class="role-item"><strong>ST (False 9 - Build-Up):</strong> Drops dynamically into the hole to connect the midfield pivot to the attack.</div>
+                <div class="role-item"><strong>CAM (Playmaker - Roaming):</strong> Operates as the central engine, drifting into wide channels or central pockets to deliver the final killing pass.</div>
+                <div class="role-item"><strong>CDMs (Deep-Lying Playmaker - Defend):</strong> Stays deep, breaks up play manually, and executes quick vertical outlet passes to start the transition.</div>
+            </div>
+            
+            <div class="pros-cons">
+                <div class="pro-column">
+                    <h3>Strengths</h3>
+                    <ul>
+                        <li>Incredible central solidity with two CDMs protecting three center-backs.</li>
+                        <li>Instant, lethal central counter-attacks using the CAM and two strikers.</li>
+                    </ul>
+                </div>
+                <div class="con-column">
+                    <h3>Weaknesses</h3>
+                    <ul>
+                        <li>Requires your wide midfielders (LM/RM) to track back heavily to prevent being overloaded on the wings.</li>
+                    </ul>
+                </div>
+            </div>
         </div>
 
       </article>
